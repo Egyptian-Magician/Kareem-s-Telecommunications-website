@@ -2,3 +2,9 @@ node_modules/
 .wrangler/
 .DS_Store
 *.log
+
+# Private pricing data - never publish; repo is public
+pricing.json
+PRICING_STRATEGY.md
+# Browser-test output
+public/.playwright-cli/
