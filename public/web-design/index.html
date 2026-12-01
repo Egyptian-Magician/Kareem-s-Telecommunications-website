@@ -13,7 +13,7 @@
 <meta property="og:description" content="Fast, hand-built websites for small businesses. Cloudflare-hosted, SEO-ready, San Diego.">
 <meta property="og:url" content="https://kar-tel.app/web-design/">
 <meta property="og:site_name" content="Kar-Tel">
-<meta name="theme-color" content="#10151D">
+<meta name="theme-color" content="#FFFFFF">
 
 <!-- ===== SEO: service structured data, tied to the LocalBusiness on the homepage ===== -->
 <script type="application/ld+json">
@@ -42,8 +42,8 @@
 
 <style>
   :root{
-    --night:#10151D;--panel:#171E29;--line:#2A3442;--copper:#D98E4A;--copper-hot:#F2A960;
-    --signal:#7BC4A4;--paper:#EDE9E1;--dim:#8B95A3;
+    --night:#FFFFFF;--panel:#F5F3EF;--line:#E2DDD4;--copper:#A8561A;--copper-hot:#8F4A12;
+    --signal:#23744F;--paper:#151B23;--dim:#5A6472;
     --display:'Unbounded',sans-serif;--body:'Archivo',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -55,9 +55,9 @@
   :focus-visible{outline:2px solid var(--copper);outline-offset:3px}
 
   .scanlines{position:fixed;inset:0;z-index:900;pointer-events:none;
-    background:repeating-linear-gradient(to bottom,rgba(0,0,0,0) 0,rgba(0,0,0,0) 2px,rgba(0,0,0,.05) 3px);opacity:.55}
+    background:repeating-linear-gradient(to bottom,rgba(0,0,0,0) 0,rgba(0,0,0,0) 2px,rgba(0,0,0,.018) 3px);opacity:.55}
 
-  nav{position:sticky;top:0;z-index:50;background:rgba(16,21,29,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
   nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
   .logo{font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:.02em}
   .logo .tld{color:var(--copper)}
@@ -115,7 +115,8 @@
   .hero-copy h1{max-width:none}
 
   /* ===== code laptop (animated) ===== */
-  .laptop{width:100%;max-width:420px;margin:0 auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.45))}
+  .laptop{--night:#10151D;--panel:#171E29;--line:#2A3442;--copper:#D98E4A;--copper-hot:#F2A960;--signal:#7BC4A4;--paper:#EDE9E1;--dim:#8B95A3}
+  .laptop{width:100%;max-width:420px;margin:0 auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.18))}
   .laptop .screen{position:relative;background:#080d15;border:1px solid var(--line);border-radius:12px 12px 4px 4px;aspect-ratio:16/10;overflow:hidden;box-shadow:0 0 42px rgba(217,142,74,.05),inset 0 0 55px rgba(0,0,0,.55)}
   .laptop .glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 85% at 50% 0%,rgba(217,142,74,.06),transparent 62%);z-index:3}
   .laptop .chrome{position:absolute;top:0;left:0;right:0;height:26px;background:#0d1420;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:6px;padding:0 12px;z-index:2;font-family:var(--mono);font-size:10px;color:var(--dim)}
@@ -146,6 +147,21 @@
   .tier .go:hover{color:var(--copper-hot)}
 
   @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+  .nav-call{flex-shrink:0;display:inline-flex;align-items:center;gap:7px;background:var(--copper);color:#fff;font-family:var(--mono);font-size:14px;font-weight:500;padding:9px 14px;border-radius:7px;white-space:nowrap;text-decoration:none}
+  .nav-call:hover{background:var(--copper-hot);color:#fff}
+  @media (max-width:760px){
+    nav .wrap{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:8px;row-gap:6px;column-gap:8px}
+    nav .nav-mail{margin-right:0}
+    nav .logo{font-size:15px;margin-right:0}
+    .logo{white-space:nowrap}
+    .navlinks{order:3;flex:0 0 100%;min-width:0;overflow-x:auto;white-space:nowrap;gap:18px;font-size:12.5px;scrollbar-width:none;padding-bottom:2px}
+    .navlinks::-webkit-scrollbar{display:none}
+    .nav-call{font-size:12.5px;padding:8px 10px;gap:5px}
+  }
+  .nav-mail{flex-shrink:0;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--copper);color:var(--copper);font-family:var(--mono);font-size:13px;padding:8px 12px;border-radius:7px;white-space:nowrap;text-decoration:none;margin-left:auto;margin-right:10px}
+  .logo{margin-right:28px}
+  .nav-mail:hover{background:var(--copper);color:#fff}
+  .nav-mail span{display:none}.nav-mail{padding:8px 10px}
 </style>
 </head>
 <body>
@@ -162,6 +178,8 @@
       <a href="/#products">Products</a>
       <a href="/#contact">Contact</a>
     </div>
+    <a class="nav-mail" href="mailto:admin@kar-tel.app" aria-label="Email admin@kar-tel.app"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>admin@kar-tel.app</span></a>
+    <a class="nav-call" href="tel:+18583998883"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>(858) 399-8883</span></a>
   </div>
 </nav>
 
@@ -336,8 +354,6 @@
   </div>
 </footer>
 
-<!-- deep-space background (swap to a desk photo via /js/space-bg.js) -->
-<script src="/js/space-bg.js" defer></script>
 <!-- analytics + ad tracking (inert until IDs are set in /js/track.js) -->
 <script src="/js/track.js" defer></script>
 
